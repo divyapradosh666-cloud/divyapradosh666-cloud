@@ -10,16 +10,9 @@ I enjoy building practical applications, solving real-world problems, and contin
 
 ## 🛠️ Technologies & Tools
 
-![Python](https://skillicons.dev/icons?i=python)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![FastAPI](https://skillicons.dev/icons?i=fastapi)
-![React](https://skillicons.dev/icons?i=react)
-![TypeScript](https://skillicons.dev/icons?i=typescript)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+
+
+**Programming:** Python, SQL
 
 **AI & Machine Learning:** Scikit-learn, Random Forest
 
@@ -40,7 +33,7 @@ An AI-powered water loss detection and repair prioritisation prototype.
 - Repair prioritisation.
 - Interactive dashboard.
 
-[View Repository](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
+[View Repository →](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
 
 ### EMERGE AI
 
@@ -61,17 +54,19 @@ An emergency transport and resilience intelligence system.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=default)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=default)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=default)" height="165" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=default)
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=divyapradosh666-cloud&theme=default&hide_border=true](https://streak-stats.demolab.com?user=divyapradosh666-cloud\&theme=default\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/divya-pradosh-410576426)
+
 
 ---
 
