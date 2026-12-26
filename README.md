@@ -54,20 +54,13 @@ An emergency transport and resilience intelligence system.
 
 ## 📊 GitHub
 
-\<p align="left">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=transparent)" height="160" />
-\</p>
+\<p align="left">   \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=transparent)" height="160" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/divya-pradosh-410576426](https://www.linkedin.com/in/divya-pradosh-410576426)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/divya-pradosh-410576426](https://www.linkedin.com/in/divya-pradosh-410576426)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" />   \</a> \</p>
 
 ---
 
