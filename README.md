@@ -1,38 +1,41 @@
-
 # Hi, I'm Pradosh 👋
 
-### AI/ML Developer | Software Engineering Enthusiast
+### Computer Science Student | Software Developer | AI & Machine Learning Enthusiast
 
-Computer Science student at VIT Mauritius, interested in Artificial Intelligence, Machine Learning, and building practical software solutions.
+I'm a Computer Science student at VIT Mauritius with an interest in software development, artificial intelligence, machine learning, and data-driven solutions.
 
-I enjoy solving real-world problems through technology and continuously improving my development skills.
+I enjoy building practical projects, solving problems, learning new technologies, and turning ideas into useful applications.
 
-## 🛠️ Tech Stack
+---
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+## 🛠️ Technologies & Tools
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql,fastapi,react,typescript,html,css,git,github,vscode](https://skillicons.dev/icons?i=python,mysql,fastapi,react,typescript,html,css,git,github,vscode)" /> \</p>
+
+**AI & Machine Learning:** Scikit-learn, Random Forest
+
+**Data & Network Tools:** NetworkX, OSMnx, Pandas
+
+**Other:** Streamlit, REST APIs
+
+---
 
 ## 🚀 Featured Projects
 
 ### AquaGuard AI
-AI-powered water loss detection and repair prioritisation prototype.
+
+An AI-powered water loss detection and repair prioritisation prototype.
 
 - Machine learning-based leak prediction.
 - Water loss estimation.
 - Repair prioritisation.
-- Streamlit dashboard.
+- Interactive dashboard.
 
-[View Project](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
+[View Project →](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
 
 ### EMERGE AI
-AI-powered emergency transport and resilience intelligence system.
+
+An emergency transport and resilience intelligence system.
 
 - Emergency route optimisation.
 - Traffic congestion prediction.
@@ -41,14 +44,31 @@ AI-powered emergency transport and resilience intelligence system.
 
 *Currently under development.*
 
+---
+
 ## 🎓 Certification
 
 - Google AI Professional Certificate
 
-## 🌐 Connect With Me
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divya-pradosh-410576426/)
+## 📊 GitHub
+
+\<p align="left">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=transparent)" height="160" />
+\</p>
 
 ---
 
-*Learn • Build • Innovate*
+## 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/divya-pradosh-410576426](https://www.linkedin.com/in/divya-pradosh-410576426)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" />
+&#x20; \</a>
+\</p>
+
+---
+
+*Always learning. Always building.*
