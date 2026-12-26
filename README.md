@@ -2,17 +2,15 @@
 
 ### Computer Science Student | Software Developer | AI & Machine Learning Enthusiast
 
-I'm a Computer Science student at VIT Mauritius interested in software development, artificial intelligence, machine learning, and data-driven solutions.
+I'm a Computer Science student at VIT Mauritius with an interest in software development, artificial intelligence, machine learning, and data-driven solutions.
 
-I enjoy building practical applications, solving real-world problems, and continuously improving my technical skills.
+I enjoy building practical projects, solving problems, learning new technologies, and turning ideas into useful applications.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-
-
-**Programming:** Python, SQL
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql,fastapi,react,typescript,html,css,git,github,vscode](https://skillicons.dev/icons?i=python,mysql,fastapi,react,typescript,html,css,git,github,vscode)" /> \</p>
 
 **AI & Machine Learning:** Scikit-learn, Random Forest
 
@@ -33,7 +31,7 @@ An AI-powered water loss detection and repair prioritisation prototype.
 - Repair prioritisation.
 - Interactive dashboard.
 
-[View Repository →](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
+[View Project →](https://github.com/divyapradosh666-cloud/AquaGuard-AI)
 
 ### EMERGE AI
 
@@ -54,19 +52,15 @@ An emergency transport and resilience intelligence system.
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=default)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=default)" height="165" /> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=divyapradosh666-cloud&theme=default&hide_border=true](https://streak-stats.demolab.com?user=divyapradosh666-cloud\&theme=default\&hide_border=true)" />
-\</p>
+\<p align="left">   \<img src="[https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=divyapradosh666-cloud\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=divyapradosh666-cloud\&layout=compact\&hide_border=true\&theme=transparent)" height="160" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-
+\<p align="left">   \<a href="[https://www.linkedin.com/in/divya-pradosh-410576426](https://www.linkedin.com/in/divya-pradosh-410576426)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" />   \</a> \</p>
 
 ---
 
